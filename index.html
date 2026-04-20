@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdoulie Marigo | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<h1>Abdoulie Marigo</h1>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<ul id="navLinks">
+<li><a href="#">Home</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<a href="#contact" class="nav-btn">Talk to me</a>
+</nav>
+
+<div class="theme-toggle" onclick="toggleTheme()">🌗</div>
+
+<!-- HERO -->
+<section class="hero">
+
+<video autoplay muted loop class="bg-video">
+<source src="WhatsApp Video 2026-04-20 at 8.49.59 PM.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="hero-text">
+<h2>I Train Like <span>a Player</span>, I Build Like <span>a Pro</span></h2>
+<p>JCC Student | HTML • CSS • Python • AI</p>
+
+<button class="btn">View Work</button>
+<!-- <a href="cv.pdf" download class="btn secondary">Download CV</a> -->
+</div>
+
+<div class="hero-img">
+<img src="WhatsApp Image 2026-04-20 at 7.53.47 PM (3).jpeg" alt="Abdoulie Marigo">
+
+<div class="hero-text">
+<h2>I’m Abdoulie Marigo, a driven student at <span>JASSEHCODECAMP</span></h2>
+<p>combining creativity and technical skills to design and develop powerful web solutions that make a difference.</p>
+</div>
+
+
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section glass">
+<h2>About Me</h2>
+<p>
+I am Abdoulie Marigo, a passionate JCC student combining football discipline with technology. I build modern, responsive websites using HTML, CSS, Python, and AI. My goal is to grow, learn, and contribute through an internship opportunity while creating impactful digital experiences.
+</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<h2>Projects</h2>
+
+<div class="projects">
+<div class="card"><h3>The Rigo’s Ways</h3><a href="https://abdouliemarigo.github.io/The-Rigo-s-Ways/" target="_blank">View</a></div>
+<div class="card"><h3>Spelling Quiz</h3><a href="https://abdouliemarigo.github.io/Spelling-Quiz/" target="_blank">View</a></div>
+<div class="card"><h3>Signup Form</h3><a href="https://abdouliemarigo.github.io/Signup-Form/" target="_blank">View</a></div>
+<div class="card"><h3>Register Form</h3><a href="https://abdouliemarigo.github.io/Register-Form/" target="_blank">View</a></div>
+<div class="card"><h3>Sunrise Medical</h3><a href="https://abdouliemarigo.github.io/JCC-Sunrise-Medical/" target="_blank">View</a></div>
+<div class="card"><h3>Fitlife Gym</h3><a href="https://abdouliemarigo.github.io/JCC-Fitlife-Gym/" target="_blank">View</a></div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section glass">
+<h2>Contact Me</h2>
+
+<div class="contact-box">
+
+<div class="contact-form">
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button class="btn">Send</button>
+</div>
+
+<div class="map">
+<iframe src="https://maps.google.com/maps?q=Brikama&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div>
+<h3>Abdoulie</h3>
+<p>Discipline meets development. Building modern web experiences.</p>
+</div>
+
+<div>
+<h3>Links</h3>
+<p>Projects</p>
+<p>Contact</p>
+</div>
+
+<div>
+<h3>Contact</h3>
+<p>abdouliemarigo11@gmail.com</p>
+<p>WhatsApp: 7191767</p>
+</div>
+</footer>
+
+<a href="https://wa.me/2207191767" class="whatsapp">💬</a>
+
+<script>
+function toggleTheme(){
+document.body.classList.toggle("light-mode");
+}
+
+function toggleMenu(){
+document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

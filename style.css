@@ -1,0 +1,327 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+text-decoration: none;
+}
+
+body{
+background:#0f2027;
+color:#fff;
+transition:0.4s;
+}
+
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 5%;
+background:rgba(0, 0, 0, 0.51);
+backdrop-filter:blur(12px);
+z-index:1000;
+flex-wrap:wrap;
+}
+
+nav h1{
+color:#00ff88;
+font-size:20px;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav ul li a{
+color:#fff;
+text-decoration:none;
+}
+
+/* MOBILE NAV */
+.menu-toggle{
+display:none;
+font-size:25px;
+cursor:pointer;
+color:#00ff88;
+}
+
+.nav-btn{
+background:#ffd400;
+color:#000000fb;
+padding:8px 15px;
+border-radius:6px;
+font-weight:bold;
+}
+
+/* THEME BUTTON */
+.theme-toggle{
+position:fixed;
+top:80px;
+right:20px;
+background:#00ff88;
+color:#000000fb;
+padding:10px;
+border-radius:50%;
+cursor:pointer;
+z-index:1000;
+}
+
+/* HERO */
+.hero{
+position:relative;
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:center;
+padding:120px 5% 60px;
+text-align:center;
+min-height:100vh;
+}
+
+.bg-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0, 0, 0, 0.286);
+z-index:-1;
+}
+
+.hero-text{
+flex:1 1 400px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.hero-text h2{
+font-size:clamp(28px,5vw,48px);
+}
+
+.hero-text span{
+color:#00ff88;
+}
+
+.hero-img{
+flex:1 1 300px;
+margin-top:20px;
+/* display: flex;
+justify-content: center;
+align-items: center; */
+}
+
+.hero-img img{
+width: 280px;;
+height: 280px;
+/* max-width:280px; */
+border-radius:50%;
+box-shadow:0 0 20px #00ff88 ;
+animation: float 4s ease-in-out infinite;
+}
+@keyframes float{
+0%{transform:translateY(0);
+}50%{transform:translateY(-15px);
+}
+100%{transform:translateY(0);}
+}
+
+/* BUTTON FIX */
+.hero-text .btn{
+margin:10px 8px;
+}
+
+.btn{
+background:#00ff88;
+color:#000;
+padding:12px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.secondary{
+background:#fff;
+}
+
+/* SECTIONS */
+.section{
+width:100%;
+padding:60px 5%;
+text-align:center;
+margin-top:40px;
+
+}
+
+.glass{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+max-width:1200px;
+margin:auto ;
+
+}
+
+/* PROJECTS */
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+margin-top:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00ff88;
+}
+
+.card a{
+color:#00ff88;
+}
+
+/* CONTACT */
+.contact-box{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+margin-top:20px;
+}
+
+.contact-form, .map{
+flex:1 1 300px;
+}
+
+.contact-form input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+}
+
+iframe{
+width:100%;
+height:250px;
+border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+padding:40px 5%;
+background:#000;
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+gap:20px;
+}
+
+footer h3{
+color:#00ff88;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#fff;
+padding:15px;
+border-radius:50%;
+}
+
+/* LIGHT MODE FIX */
+.light-mode{
+background:#c5eebfc2;
+color:#0e0000;
+}
+
+.light-mode nav{
+background:#13210f;
+}
+
+.light-mode nav h1{
+color:#e9f0ec;
+}
+
+.light-mode a{
+color:#0bff85;
+}
+
+.light-mode .btn{
+background:#00c853;
+color:#fff;
+
+}
+
+.light-mode .secondary{
+background:#fbf8f8;
+border:2px solid #00c853;
+color:#00c853;
+
+}
+
+
+.light-mode footer{
+background:#ddddddbb;
+}
+
+/* MOBILE FIX */
+@media(max-width:768px){
+
+nav ul{
+display:none;
+flex-direction:column;
+width:100%;
+background:#000;
+padding:15px;
+}
+
+nav ul.active{
+display:flex;
+}
+
+.menu-toggle{
+display:block;
+}
+
+.nav-btn{
+display:none;
+}
+
+.hero{
+padding-top:100px;
+}
+
+.hero-text h2{
+font-size:28px;
+}
+
+.btn{
+width:100%;
+}
+}
